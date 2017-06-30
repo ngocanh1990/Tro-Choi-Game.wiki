@@ -2,4 +2,4 @@ Bộ sưu tập trò chơi thời trang được thiết kế cho những bé g�
 
 Trong trò chơi thời trang, bạn có thể biến cô người mẫu thành siêu sao chỉ bằng vài cú nhấp chuột. Hãy tìm kiếm hàng tấn những bộ váy, áo, đầu, và giầy cao gót để có thể lựa chọn theo sở thích của mình. Thử nhiều loại trang phục khác nhau chỉ trong vài giây! Sau khi bạn đã thiết kế được một bộ trang phục đẹp mắt, hãy thiết kế mái tóc của người mẫu, trang điểm thêm màu, và bắt đầu chọn các loại phụ kiện. Hãy chọn những đôi bông tai chói lóa, cài lên tóc cô một chiếc nơ, để cô thật sự tỏa sáng! Trong bộ sưu tập thời gian, bạn có thể chơi với rất nhiều cô gái, từ người mẫu chuyên nghiệp tới những bạn gái tuổi teen.
 
-CHƠI MIỄN PHÍ TẠI ĐÂY:  [Trò chơi thời trang](http://www.trochoiviet.com/game-thoi-trang)). 
+CHƠI MIỄN PHÍ TẠI ĐÂY:  [Trò chơi thời trang](http://www.trochoiviet.com/game-thoi-trang). 
